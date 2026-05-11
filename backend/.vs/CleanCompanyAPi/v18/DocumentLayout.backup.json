@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\controllers\\mecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:controllers\\mecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\cleancompanyapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:cleancompanyapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\models\\companydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:models\\companydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\services\\companyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:services\\companyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|c:\\users\\fast\\downloads\\company-lookup-app-main\\backend\\services\\icompanyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C1375EF-DF46-68FB-B392-6E1441CF5B52}|CleanCompanyAPi.csproj|solutionrelative:services\\icompanyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CleanCompanyAPi.csproj",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\CleanCompanyAPi.csproj",
+              "RelativeDocumentMoniker": "CleanCompanyAPi.csproj",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\CleanCompanyAPi.csproj",
+              "RelativeToolTip": "CleanCompanyAPi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-29T08:20:10.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CompaniesController.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Controllers\\CompaniesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CompaniesController.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Controllers\\CompaniesController.cs",
+              "RelativeToolTip": "Controllers\\CompaniesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:00:52.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:02:00.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-05T12:07:20.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:20:43.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MeController.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Controllers\\MeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MeController.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Controllers\\MeController.cs",
+              "RelativeToolTip": "Controllers\\MeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T10:06:32.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CompanyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Models\\CompanyDto.cs",
+              "RelativeDocumentMoniker": "Models\\CompanyDto.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Models\\CompanyDto.cs",
+              "RelativeToolTip": "Models\\CompanyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T01:59:52.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T09:56:00.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T08:27:37.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-29T07:56:03.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CompanyService.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Services\\CompanyService.cs",
+              "RelativeDocumentMoniker": "Services\\CompanyService.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Services\\CompanyService.cs",
+              "RelativeToolTip": "Services\\CompanyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T02:00:17.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICompanyService.cs",
+              "DocumentMoniker": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Services\\ICompanyService.cs",
+              "RelativeDocumentMoniker": "Services\\ICompanyService.cs",
+              "ToolTip": "C:\\Users\\Fast\\Downloads\\company-lookup-app-main\\backend\\Services\\ICompanyService.cs",
+              "RelativeToolTip": "Services\\ICompanyService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T01:59:12.527Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
